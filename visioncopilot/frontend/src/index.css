@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --color-bg: #05060a;
+  --color-text: #ffffff;
+}
+
+html, body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+
+.section-spacing {
+  padding-top: 13rem; /* ~pt-52 equivalent */
+}
+
+@media (min-width: 768px) {
+  .section-spacing {
+    padding-top: 16rem; /* md:pt-64 */
+  }
+}
